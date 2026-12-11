@@ -438,7 +438,7 @@ Geschlossen
 Ja (nur die aufgeführten Eigenschaften zulässig)
 
 Kennzahlen  
-131 Instanzen mit je 6 bis 32 Tripeln (im Mittel 11.5)
+136 Instanzen mit je 6 bis 32 Tripeln (im Mittel 11.4)
 
 Open Data  
 Ja ([auf LINDAS
@@ -813,7 +813,7 @@ Geschlossen
 Ja (nur die aufgeführten Eigenschaften zulässig)
 
 Kennzahlen  
-154 Instanzen mit je 6 bis 29 Tripeln (im Mittel 11.9)
+151 Instanzen mit je 6 bis 29 Tripeln (im Mittel 12.0)
 
 Open Data  
 Ja ([auf LINDAS
@@ -1003,7 +1003,7 @@ Geschlossen
 Ja (nur die aufgeführten Eigenschaften zulässig)
 
 Kennzahlen  
-270 Instanzen mit je 5 bis 40 Tripeln (im Mittel 11.3)
+269 Instanzen mit je 5 bis 40 Tripeln (im Mittel 11.3)
 
 Open Data  
 Ja ([auf LINDAS
@@ -1204,7 +1204,7 @@ Geschlossen
 Ja (nur die aufgeführten Eigenschaften zulässig)
 
 Kennzahlen  
-7 Instanzen mit je 31 bis 143 Tripeln (im Mittel 65.7)
+7 Instanzen mit je 31 bis 146 Tripeln (im Mittel 66.1)
 
 Open Data  
 Ja ([auf LINDAS
