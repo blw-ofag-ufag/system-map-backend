@@ -37,7 +37,6 @@ systemmap:SH7U7SUsgqWmNqXA5 a dcmitype:Collection ;
         systemmap:SsFdxnjM8hgUdzVT5,
         zefix:414877,
         zefix:1441172,
-        systemmap:S9ef677e7b565bf9,
         zefix:321790,
         systemmap:SGdyOoksCnRRZwi2Q,
         systemmap:SK6JOIUV1UjrOYD7f,
@@ -89,12 +88,10 @@ systemmap:SH7U7SUsgqWmNqXA5 a dcmitype:Collection ;
         systemmap:S49a6caf92b3058d,
         systemmap:SzrnfKnzjo2egouKl,
         systemmap:SXekzo74vRcL6VkjL,
-        systemmap:SPDsRNDwfr6fKFrRc,
         systemmap:SWSDKVAr9pdy3T38R,
         systemmap:ShjUfLjdanc83Dr0d,
         systemmap:S2lqf2px29PzK3059,
         systemmap:Sqv5Vh286L7iinjmy,
-        systemmap:SOK9kQP8T3M2qPNEL,
         systemmap:Sb9170e5822932c9,
         systemmap:Sacff15d7f07af30,
         systemmap:Sacff15d7f07af31,
@@ -116,7 +113,6 @@ systemmap:SH7U7SUsgqWmNqXA5 a dcmitype:Collection ;
         systemmap:Saeb98b8b20b87dc,
         systemmap:Sbc93f958f0b123f,
         systemmap:Saf2a33246ce133f,
-        systemmap:Se5bcee032bfbd65,
         systemmap:S5aa8657dd97155b,
         systemmap:Scec2e0aa684d0b6,
         systemmap:Sea72fe8a17beead,
@@ -130,13 +126,11 @@ systemmap:SH7U7SUsgqWmNqXA5 a dcmitype:Collection ;
         systemmap:S59098ed667cb3bd,
         systemmap:S7ddb5605c1326b4,
         systemmap:S8944f12a7ca83e4,
-        systemmap:S4x04ackmG5yne5By,
         systemmap:SvmW0FRiWcALdXgAa,
         systemmap:SXIwI6eU6lZZOFVR4,
         systemmap:SXDe1c5blay5pm1f7,
         systemmap:SGXgfZIB9hCBv4fIa,
         systemmap:Se35WpC7gmVkMSoME,
-        systemmap:Sd6e0fe2eee8f943,
         systemmap:Se28f3bb2be7ce5e,
         systemmap:Se11c26403a91b7f,
         systemmap:Sfcb669880d3a0c8,
@@ -154,7 +148,6 @@ systemmap:SH7U7SUsgqWmNqXA5 a dcmitype:Collection ;
         systemmap:S6e777b275a43632,
         systemmap:S77a8bd0c2e5fb0f,
         systemmap:S92c678287d7c7c3,
-        systemmap:S27626110a39e3ed,
         systemmap:S1df451f0356426f,
         systemmap:Sfffaefb08722c2d,
         systemmap:S89f091bfc2a8ee0,
@@ -167,7 +160,17 @@ systemmap:SH7U7SUsgqWmNqXA5 a dcmitype:Collection ;
         systemmap:S9oFBawOIYUs3mJqf,
         systemmap:SqbzqGjI3ws0stDBH, 
         systemmap:S6VoEiipMp2iFhpvi ,
-        systemmap:S7aG1r5IoOvAalIFb .
+        systemmap:S7aG1r5IoOvAalIFb,
+        systemmap:SN3ZnW9gb1SaNe6IX,
+        zefix:1669884,
+        systemmap:SSEj0xtno9j9wHxWr,
+        systemmap:SVNIr0o1npqtwrzWL,
+        systemmap:SHRrZjLYC8v0XlHrc,
+        systemmap:SWDi5NcoTTFFqb0Oy,
+        systemmap:SdY239kWsSgbXnj9U,
+        systemmap:S6oxPmqvoPXK60ixV,
+        systemmap:SCUatoCrEctdDcLnD,
+        systemmap:SmbeR9YdhkICJGkzY .
 
 
 # ==============================================================================
@@ -239,13 +242,6 @@ zefix:1441172 a schema:Organization ;
     schema:name "qualiporc Genossenschaft"@de ;
     schema:description "Der Gesundheitsservice der qualiporc Genossenschaft (QGS) ist ein schweizweit tätiger Gesundheitsdienst für die Schweineproduktion."@de ;
     schema:url <https://qualiporc.ch/> .
-
-systemmap:S9ef677e7b565bf9 a schema:Organization ;
-    schema:name "Fachstelle Animal Health Info System"@de ;
-    schema:description "Die Fachstelle AHIS ist primär für den Betrieb von \"Pig Health Info System\" und \"Catle Health Info System\" zuständig. Dies beinhaltet idie Betreuung  und  Unterstützung der Nutzer:innen, aber auch das Testen der Neuentwicklungen und die Planung derer Veröffentlichung . Ausserdem ist die Fachstelle für die Betreuung und Administration der Programme PathoPig und ZoE-BTA zuständig. Organisatorisch ist die Fachstelle Nutztiergesundheit Schweiz mit Sitz in Zollikofen angegliedert."@de ;
-    systemmap:abbreviation "AHIS"@en ;
-    schema:parentOrganization zefix:1457969 ;
-    schema:url <https://www.nutztiergesundheit-schweiz.ch/ahis/> .
 
 zefix:321790 a schema:Organization ;
     schema:name "UFA AG"@de ;
@@ -368,7 +364,6 @@ systemmap:Sc4ba6ce6ae8d41c a schema:Organization ;
     schema:name "Rindergesundheit Schweiz"@de ;
     schema:parentOrganization zefix:1457969 ;
     schema:description "Rindergesundheit Schweiz (RGS) bietet Dienstleistungen und Gesundheitsprogramme für Rinderbestände an. RGS unterstützt Betriebsleitende und Bestandestierärzte/-tierärztinnen durch Beratung, Bestandesdiagnostikbesuche, Bildungsveranstaltungen, Fachvorträge und Fachinformationen. Als Organisation ist RGS dem Verein Nutztiergesundheit Schweiz (NTGS) angegliedert und ist am 01.10.2021 aus dem ehemaligen Rindergesundheitsdienst, vereint mit dem Schweizer Kälbergesundheitsdienst (KGD), entstanden. Seit dem 01.07.2023 hat RGS die operativen Tätigkeiten des KGD vollständig übernommen.  Die zwei Standorte befinden sich in  Zollikofen und in Zürich."@de ;
-    systemmap:access systemmap:SOK9kQP8T3M2qPNEL ;
     schema:url <https://www.rgs-ntgs.ch/> .
 
 zefix:1695977 a schema:Organization ;
@@ -507,13 +502,6 @@ systemmap:SXekzo74vRcL6VkjL a schema:SoftwareApplication ;
     systemmap:contains systemmap:S8944f12a7ca83e4 ;
     schema:description "Das Elektronische Behandlungsjournal (EBJ) ist ein webbasiertes Tool von Qualiporcs Gesundheitsservice QGS zur einheitlichen elektronischen Erfassung und Auswertung von Medikamenteneinsätzen sowie Behandlungen einzelner Tiere und Tiergruppen auf Schweine-Zucht- und Mastbetrieben, inklusive Dosierungsberechnung, Absetzfristenmanagement und Quartalsvergleichen zum Antibiotikaeinsatz."@de .
 
-systemmap:SPDsRNDwfr6fKFrRc a schema:SoftwareApplication ;
-    schema:name "Pig Health Info System"@en ;
-    schema:description "Das Pig Health Info System PHIS einer App dient der Erfassung von Schweinegesundheitsdaten im Rahmen von Bestandes- und Einzeltier-Untersuchungen, mit Erzeugen von automatischen Berichten. Es dient weitrhin den TierärztInnen und den TierhalterInnen als Dokumentation, vereinfacht aber auch den Informationsfluss von den TierärztInnen zu den TierhalterInnen. In PHIS werden ausserdem Dazen zu den Programmen \"ZoE BTA\" und \"PathoPig\" erfasst und verwaltet."@de ;
-    systemmap:abbreviation "PHIS"@en ;
-    systemmap:operatedBy systemmap:S9ef677e7b565bf9 ;
-    systemmap:contains systemmap:S4x04ackmG5yne5By .
-
 systemmap:SWSDKVAr9pdy3T38R a schema:SoftwareApplication ;
     schema:name "SuisData"@de ;
     schema:description "SuisData ist eine webbasierte Managementsoftware der SUISAG für Schweinehalter zur digitalen Erfassung, Auswertung und Verwaltung von tierindividuellen Leistungs- und Zuchtdaten."@de ;
@@ -559,12 +547,6 @@ systemmap:Sqv5Vh286L7iinjmy a schema:SoftwareApplication,
     systemmap:contains systemmap:Se35WpC7gmVkMSoME,
         systemmap:SGXgfZIB9hCBv4fIa,
         systemmap:SXDe1c5blay5pm1f7 .
-
-systemmap:SOK9kQP8T3M2qPNEL a schema:SoftwareApplication ;
-    schema:name "Cattle Health Info System"@de ;
-    schema:description "Das Cattle Health Info System in Form einer App dient der Erfassung von Rindergesundheitsdaten im Rahmen von Bestandes- und Einzeltier-Untersuchungen, mit Erzeugen von automatischen Berichten. Es dient weitrhin den TierärztInnen und den TierhalterInnen als Dokumentation, vereinfacht aber auch den Informationsfluss von den Tierärzt:innen zu den Tierhalter:innen."@de ;
-    systemmap:operatedBy systemmap:S9ef677e7b565bf9 ;
-    systemmap:contains systemmap:Sd6e0fe2eee8f943 .
 
 systemmap:Sb9170e5822932c9 a schema:SoftwareApplication ;
     schema:name "Lely Horizon"@de ;
@@ -697,12 +679,6 @@ systemmap:Sbf2a33246ce235f a schema:SoftwareApplication ;
     systemmap:contains systemmap:S92c678287d7c7c3 ;
     schema:description "CowManager ist ein Sensorsystem zur Kuhüberwachung und besteht aus verschiedenen Modulen: Fruchtbarkeit, Gesundheit und Transitphase- & Fütterung. Der Ohrsensor misst die Temperatur in Kombination mit dem Fress- und Wiederkauverhalten sowie der Bewegungsaktivität. So werden brünstige Kühe und kranke Tiere erkannt. «CowManager» ermöglicht eine einfache Installation: Ein Sensor wird am Ohr des Tieres angebracht, der Router sowie die Schnittstelle zum Herdenmanagementprogramm werden installiert. Anschliessend können die Daten der Herde auf dem Endgerät empfangen werden."@de .
 
-systemmap:Se5bcee032bfbd65 a schema:SoftwareApplication ;
-    schema:name "Cattle Health Info System"@de ;
-    systemmap:operatedBy systemmap:Sc4ba6ce6ae8d41c ;
-    systemmap:contains systemmap:S27626110a39e3ed ;
-    schema:description "Das Cattle Health Info System in Form einer App dient der Erfassung von Rindergesundheitsdaten im Rahmen von Bestandes- und Einzeltier-Untersuchungen, mit Erzeugen von automatischen Berichten. Es dient weitrhin den Tierärzt:innen und den Tierhalter:innen als Dokumentation, vereinfacht aber auch den Informationsfluss von den Tierärzt:innen zu den Tierhalter:innen."@de .
-
 systemmap:S5aa8657dd97155b a schema:SoftwareApplication ;
     schema:name "Barto-Baustein UFA Gallo Support"@de ;
     schema:description "Mit UFA Gallo Support können die Leistungen einer Geflügelherde digital dokumentiert und analysiert werden. So können unter anderem Einstallung und Tierbewegungen erfasst, die Zuteilung der Futterlieferungen automatisiert, Tierleistung ausgewertet, Behandlungen und Impfungen erfasst, und  Wasser- und Futterverbrauch, Gewicht, Legeleistung und Abgängen analysiert werden. Das System ist ein Baustein von barto."@de ;
@@ -799,12 +775,6 @@ systemmap:S8944f12a7ca83e4 a dcat:Dataset ;
         keyword:antibiotics,
         keyword:herdmanagement .
 
-systemmap:S4x04ackmG5yne5By a dcat:Dataset ;
-    schema:name "PHIS Tiergesundheit"@de ;
-    schema:description "Enthält unter anderem Angaben zu Befunden und Diagnosen beim Schwein aus Routineuntersuchen, TAM-Besuchen oder den Programmen ZoE-BTA und PathoPig"@de ;
-    schema:keywords keyword:animalhealth,
-        keyword:herdmanagement .
-
 systemmap:SvmW0FRiWcALdXgAa a dcat:Dataset ;
     schema:name "SuisData Tiergesundheit"@de ;
     schema:description "Enthält unter anderem Angaben zu Befunden und Diagnosen beim Schwein aus Routine-oder Spezialuntersuchen."@de ;
@@ -832,12 +802,6 @@ systemmap:SGXgfZIB9hCBv4fIa a dcat:Dataset ;
 systemmap:Se35WpC7gmVkMSoME a dcat:Dataset ;
     schema:name "UFA2000 Wurferfassung"@de ;
     schema:description "Enthält unter anderem Angaben zu Wurfdaten von Sauen"@de ;
-    schema:keywords keyword:animalhealth,
-        keyword:herdmanagement .
-
-systemmap:Sd6e0fe2eee8f943 a dcat:Dataset ;
-    schema:name "Cattle-Health-Info-System-Daten"@de ;
-    schema:description "Enthält unter anderem Angaben zu Befunden und Diagnosen beim Rind aus Routineuntersuchen oder Tierarzneimittel-Besuchen."@de ;
     schema:keywords keyword:animalhealth,
         keyword:herdmanagement .
 
@@ -963,13 +927,6 @@ systemmap:S92c678287d7c7c3 a dcat:Dataset ;
     schema:keywords keyword:animalhealth,
         keyword:herdmanagement .
 
-systemmap:S27626110a39e3ed a dcat:Dataset ;
-    schema:name "Basisgesundheitsprogramm Milchvieh"@de ;
-    schema:description "Enthält unter anderem Daten zu im Basis-Gesundheitsprogramm Milchvieh untersuchten Parametern wie Haltung, Euter- und Klauengesundheit, Fruchtbarkeit, Kälber und Biosicherheit."@de ;
-    schema:keywords keyword:animalhealth,
-        keyword:herdmanagement,
-        keyword:dairyfarming .
-
 systemmap:S1df451f0356426f a dcat:Dataset ;
     schema:name "Gallo Support Tiergesundheit"@de ;
     schema:description "Enthält unter anderem Daten zu Einstallung des Geflügels, Tierbewegungen, Fütterung, Wasser- und Futterverbrauch, Gewicht, Legeleistung und Abgängen wie auch Behandlungen und Impfungen."@de ;
@@ -996,3 +953,68 @@ systemmap:Sfae06196dfd6ef4 a dcat:Dataset ;
     schema:keywords keyword:animalhealth,
         keyword:herdmanagement,
         keyword:dairyfarming .
+
+systemmap:SSEj0xtno9j9wHxWr a dcat:Dataset ;
+    schema:name "Herdy Behandlungsjournal"@de ;
+    schema:description "Beinhaltet unter anderem Angaben zu Befunden und Diagnosen sowie zu medikamentellen Behandlungen bei Nutztieren und Nutztierbeständen (Schafe, Ziegen, Rinder, Schweine). Erfasst werden die Pflichtangaben nach TAMV Art. 28, z. B. Präparat, Menge, Behandlungsdauer, behandelnde Tierärztin oder behandelnder Tierarzt und Absetzfristen für Fleisch und Milch, für Einzeltier- und Gruppenbehandlungen, Entwurmungen und Trockenstellen. Änderungen werden protokolliert; das Journal lässt sich für Kontrollen exportieren."@de ;
+    schema:keywords keyword:animalhealth,
+        keyword:antibiotics,
+        keyword:veterinarydrugs ;
+    systemmap:containedIn systemmap:SN3ZnW9gb1SaNe6IX .
+
+systemmap:SVNIr0o1npqtwrzWL a dcat:Dataset ;
+    schema:name "Herdy Gesundheitsereignisse"@de ;
+    schema:description "Enthält Impfungen mit geplanten Wiederholungsimpfungen, Kastrationen und Klauenpflege mit Befunden je Klaue (z. B. Moderhinke, Abszess, überwachsene Klauen) für Einzeltiere und Gruppen. Fotos können als Beleg angehängt werden."@de ;
+    schema:keywords keyword:animalhealth,
+        keyword:veterinarydrugs,
+        keyword:animalwelfare ;
+    systemmap:containedIn systemmap:SN3ZnW9gb1SaNe6IX .
+
+systemmap:SHRrZjLYC8v0XlHrc a dcat:Dataset ;
+    schema:name "Herdy Moderhinke-Sanierung"@de ;
+    schema:description "Enthält den Moderhinke-Status des Betriebs, Sanierungen mit Datum des letzten positiven Befunds, das Klauenbad-Protokoll sowie die Probenahmen für die Nachkontrolle."@de ;
+    schema:keywords keyword:animalhealth,
+        keyword:epizooticdiseases,
+        keyword:diagnostics ;
+    systemmap:containedIn systemmap:SN3ZnW9gb1SaNe6IX .
+
+systemmap:SWDi5NcoTTFFqb0Oy a dcat:Dataset ;
+    schema:name "Herdy Pflegedaten"@de ;
+    schema:description "Enthält FAMACHA-Bewertungen bei Schafen und Ziegen (Anämie als Hinweis auf Magen-Darm-Würmer, Grundlage für gezielte Entwurmungen), Schurdaten mit Befunden, Gewichte und Zuwachs sowie Pflegenotizen mit Wiedervorlage zu Einzeltieren, Gruppen oder Weiden."@de ;
+    schema:keywords keyword:animalhealth,
+        keyword:herdmanagement ;
+    systemmap:containedIn systemmap:SN3ZnW9gb1SaNe6IX .
+
+systemmap:SdY239kWsSgbXnj9U a dcat:Dataset ;
+    schema:name "Herdy Tankmilchproben und Milchsperren"@de ;
+    schema:description "Enthält die Resultate der Milchprüfung je Probe (Keimzahl, Zellzahl, Hemmstoffbefund) für Kuh-, Ziegen- und Schafmilch mit Abgleich gegen die Beanstandungsgrenzen sowie die Übersicht der Tiere, deren Milch wegen laufender Absetzfristen nicht abgeliefert werden darf."@de ;
+    schema:keywords keyword:animalhealth,
+        keyword:dairyfarming,
+        keyword:antibiotics ;
+    systemmap:containedIn systemmap:SN3ZnW9gb1SaNe6IX .
+
+systemmap:S6oxPmqvoPXK60ixV a dcat:Dataset ;
+    schema:name "Herdy Geburts- und Fruchtbarkeitsdaten"@de ;
+    schema:description "Enthält Belegungen, Brunst- und Trächtigkeitskontrollen sowie Geburten mit Geburtsverlauf (von ohne Hilfe bis tierärztliche Geburtshilfe oder Kaiserschnitt), Wurfgrösse, Totgeburten und Beurteilung der Muttereigenschaften."@de ;
+    schema:keywords keyword:reproduction,
+        keyword:animalhealth,
+        keyword:animalbreeding ;
+    systemmap:containedIn systemmap:SN3ZnW9gb1SaNe6IX .
+
+systemmap:SCUatoCrEctdDcLnD a dcat:Dataset ;
+    schema:name "Herdy Auslaufjournal"@de ;
+    schema:description "Enthält die täglichen Weide- und Auslaufeinträge je Tierkategorie für die Programme RAUS und BTS als Nachweis für Kontrollen."@de ;
+    schema:keywords keyword:animalwelfare,
+        keyword:agriculturalcontrol ;
+    systemmap:containedIn systemmap:SN3ZnW9gb1SaNe6IX .
+
+systemmap:SmbeR9YdhkICJGkzY a dcat:Dataset ;
+    schema:name "Herdy Tierverzeichnis"@de ;
+    schema:description "Enthält das Tierverzeichnis des Betriebs mit Identifikation (Ohrmarke), Abstammung, Standort, Zu- und Abgängen sowie dem BVD-Status je Rind aus der TVD. Meldungen an die TVD werden mit Status und Rückmeldung protokolliert."@de ;
+    schema:keywords keyword:animaltraceability,
+        keyword:epizooticdiseases,
+        keyword:herdmanagement ;
+    systemmap:containedIn systemmap:SN3ZnW9gb1SaNe6IX ;
+    prov:wasDerivedFrom systemmap:S4BoMPavXD5gIObm ;
+    systemmap:informs systemmap:S7mhWQjPZiSFc8dU,
+        systemmap:SVXa3t3SyxjgPiLBx .
